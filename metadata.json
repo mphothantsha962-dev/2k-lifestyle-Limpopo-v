@@ -1,0 +1,8 @@
+{
+  "name": "2K LIFESTYLE (LIMPOPO V)",
+  "description": "A South African 3D open-world life simulation game featuring townships, malls, drivable cars and minibus taxis, jobs, businesses, real estate, character customisation, offline solo play, and online multiplayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
